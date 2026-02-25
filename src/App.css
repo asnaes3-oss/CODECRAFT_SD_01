@@ -1,0 +1,81 @@
+/* Full page background */
+.page {
+  background: #f4f8ff;
+  min-height: 100vh;
+  padding-top: 70px;
+}
+
+/* Top-left logo */
+.top-logo {
+  position: fixed;
+  top: 10px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #3f51b5;
+}
+
+.top-logo span {
+  font-size: 18px;
+  font-weight: 600;
+  color: #3f51b5;
+}
+
+/* Main card container */
+.container {
+  width: 90%;
+  max-width: 420px;
+  background: white;
+  margin: auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+  color: #3f51b5;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #3f51b5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #243192;
+}
+
+/* Result box */
+.result-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #eef3ff;
+  border-radius: 10px;
+  text-align: left;
+}
